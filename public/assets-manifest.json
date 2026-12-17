@@ -25,6 +25,14 @@
       "contentType": "image/jpeg",
       "githubRawUrl": "https://raw.githubusercontent.com/CentralSpringfieldLL/Public_Assets/main/public/newsletters/2026-11-21/field-maintenance-2026-11-14-3-525adb9dc6ad.jpg",
       "cloudflareUrl": "https://assets.csll.org/newsletters/2026-11-21/field-maintenance-2026-11-14-3-525adb9dc6ad.jpg"
+    },
+    {
+      "key": "newsletters/2026-12-16/dbat-csll-open-house-flyer-a8ef6c2ae1be.png",
+      "sha256": "a8ef6c2ae1be66388c3df354548c9bf112cb5c70c95a023f7611330a8e191e74",
+      "bytes": 131654,
+      "contentType": "image/png",
+      "githubRawUrl": "https://raw.githubusercontent.com/CentralSpringfieldLL/Public_Assets/main/public/newsletters/2026-12-16/dbat-csll-open-house-flyer-a8ef6c2ae1be.png",
+      "cloudflareUrl": null
     }
   ]
 }
